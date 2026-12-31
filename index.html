@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap" rel="stylesheet">
+  <title>HP Products &amp; The Browser Choice Alliance</title>
+  <style>
+    :root {
+      --hp-blue: #0096D6;
+      --hp-dark: #0A2540;
+      --bg-light: #F8FAFC;
+      --text-main: #1E293B;
+      --text-muted: #475569;
+      --white: #FFFFFF;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "TikTok Sans", sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--hp-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand span {
+      color: var(--hp-blue);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      margin-left: 1.5rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--hp-blue);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--hp-dark) 0%, #163E68 100%);
+      color: var(--white);
+      padding: 5rem 5%;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      max-width: 800px;
+      margin: 0 auto 1rem;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.125rem;
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      color: #CBD5E1;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--hp-blue);
+      color: var(--white);
+      padding: 0.75rem 1.75rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #007BB0;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4rem 5%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      color: var(--hp-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Grid Layouts */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      color: var(--hp-dark);
+      margin-bottom: 0.75rem;
+      font-size: 1.35rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #E0F2FE;
+      color: #0369A1;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+
+    /* Alliance Banner */
+    .alliance-box {
+      background-color: var(--white);
+      border-left: 5px solid var(--hp-blue);
+      padding: 2.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      margin-bottom: 4rem;
+    }
+
+    .alliance-box h2 {
+      color: var(--hp-dark);
+      margin-bottom: 1rem;
+    }
+
+    .browser-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .browser-pill {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--hp-dark);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--hp-dark);
+      color: #94A3B8;
+      text-align: center;
+      padding: 2.5rem 5%;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--white);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">HP <span>&times;</span> Browser Choice</div>
+    <nav>
+      <a href="#mission">The Mission</a>
+      <a href="#products">HP Devices</a>
+      <a href="#browsers">Supported Browsers</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Your HP Device. Your Browser Choice.</h1>
+    <p>Explore HP Windows laptops and desktops engineered for performance—and learn how the Browser Choice Alliance advocates for your right to freely choose and keep your preferred web browser.</p>
+    <a href="#products" class="btn">Explore HP Devices</a>
+  </section>
+
+  <main class="container">
+
+    <section id="mission" class="alliance-box">
+      <h2>Why Browser Choice Matters on Windows PCs</h2>
+      <p>
+        When you set up a new Windows PC, you deserve straightforward, one-click control over how you access the web. The <a href="https://browserchoicealliance.org/" target="_blank" rel="noopener">Browser Choice Alliance</a> advocates for fair competition, transparent default settings, and an end to dark patterns that override user preferences on desktop operating systems.
+      </p>
+      <div class="browser-list" id="browsers">
+        <span class="browser-pill">Google Chrome</span>
+        <span class="browser-pill">Mozilla Firefox</span>
+        <span class="browser-pill">Opera</span>
+        <span class="browser-pill">Vivaldi</span>
+        <span class="browser-pill">Waterfox</span>
+        <span class="browser-pill">Wavebox</span>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-title">
+        <h2>Featured HP Windows Systems</h2>
+        <p>High-performance hardware ready for whichever browser and workflow you prefer.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div>
+            <span class="tag">Business &amp; Enterprise</span>
+            <h3>HP EliteBook Series</h3>
+            <p>Built for hybrid professionals with enterprise-grade security, long battery life, and seamless multi-browser workspace management.</p>
+          </div>
+          <a href="https://www.hp.com/" target="_blank" rel="noopener" class="btn">View EliteBook Lineup</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Premium Consumer</span>
+            <h3>HP OmniBook &amp; Spectre</h3>
+            <p>Ultra-thin AI PCs with high-resolution displays designed for effortless multitasking across your favorite web apps and extensions.</p>
+          </div>
+          <a href="https://www.hp.com/" target="_blank" rel="noopener" class="btn">View OmniBook &amp; Spectre</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Workstations &amp; Desktops</span>
+            <h3>HP ZBook &amp; Envy Desktops</h3>
+            <p>Heavy-duty processing power and memory capacity built to handle demanding web development, research, and tab-heavy workflows.</p>
+          </div>
+          <a href="https://www.hp.com/" target="_blank" rel="noopener" class="btn">View Workstations</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HP Inc. &amp; Browser Choice Initiative. Independent informational resource.</p>
+    <p style="margin-top: 0.5rem;">
+      Learn more at <a href="https://browserchoicealliance.org/" target="_blank" rel="noopener">BrowserChoiceAlliance.org</a> | Official hardware specs at <a href="https://www.hp.com/" target="_blank" rel="noopener">HP.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
